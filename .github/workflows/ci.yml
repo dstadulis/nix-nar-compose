@@ -1,0 +1,71 @@
+# SPDX-License-Identifier: MIT
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lean-verify:
+    name: Lean 4 Formal Proofs & Simulator
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Build Lean 4 proofs
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        with:
+          auto-config: false
+          build: true
+          test: false
+          lint: false
+
+      - name: Execute nar-sim verification harness
+        run: lake exe nar-sim
+
+      - name: Run Lean proof-hygiene, SPDX, and SVG lint
+        run: make lint
+
+      - name: Verify standard-only Lean axioms across all 7 modules
+        run: make verify-axioms
+
+  bench-parity-ci:
+    name: Wire-Parity, Security & Artifact Integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Lint Python scripts, Lean source hygiene, SPDX headers, and SVG XML
+        run: make lint
+
+      - name: Verify Python-Lean wire parity, 12 negative crypto checks, and tracked datasets
+        run: make test
