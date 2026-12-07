@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: MIT
+# Normalize text files to LF line endings across platforms
+* text=auto eol=lf
+
+*.lean text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+Makefile text eol=lf
+lean-toolchain text eol=lf
+
+# Classify generated benchmark vector figures for clean diffs & Linguist stats
+bench/charts/*.svg text eol=lf linguist-generated=true

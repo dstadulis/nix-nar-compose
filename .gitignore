@@ -1,0 +1,28 @@
+# SPDX-License-Identifier: MIT
+# Build artifacts and caches
+.lake/
+lake-manifest.json
+*.olean
+*.ilean
+*.c.o
+*.c.o.export
+*.c.o.noexport
+
+# Python bytecode & local test caches
+__pycache__/
+bench/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS, shell, and editor temporary files
+.DS_Store
+.zcompdump*
+*.tmp
+*.tmp*
+*.swp
+*.swo
+*~
+
+# Note: bench/results/*.json, bench/results/*.csv, and bench/charts/*.svg
+# are intentionally tracked to preserve reproducible benchmark artifacts.
