@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="560" viewBox="0 0 1160 560">
+  <title>2. Tail Latency (p50 / p95 / p99) Across Straggler Regimes</title>
+  <rect x="0" y="0" width="1160" height="560" fill="#FFFFFF" />
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.0" font-weight="bold" fill="#0F172A">2. Tail Latency (p50 / p95 / p99) Across Straggler Regimes</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" fill="#475569">Real 8-process loopback TCP fleet (64 MB archive, 25% churn) — bars show p50, whiskers show p95→p99; verifies Lean lex_first_straggler_zero_progress</text>
+  <rect x="24.00" y="74.00" width="548.00" height="412.00" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.00" rx="8.00" />
+  <text x="40.00" y="98.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A" text-anchor="start">End-to-End Epoch Latency (p50 / p95 / p99)</text>
+  <rect x="444.50" y="83.00" width="113.50" height="20.00" fill="#0F766E" rx="4.00" />
+  <text x="501.25" y="96.80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#FFFFFF" text-anchor="middle">REAL 8-PROC TCP</text>
+  <line x1="86.00" y1="434.00" x2="550.00" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" />
+  <text x="78.00" y="438.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">0</text>
+  <line x1="86.00" y1="371.60" x2="550.00" y2="371.60" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="78.00" y="375.60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">40</text>
+  <line x1="86.00" y1="309.20" x2="550.00" y2="309.20" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="78.00" y="313.20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">80</text>
+  <line x1="86.00" y1="246.80" x2="550.00" y2="246.80" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="78.00" y="250.80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">120</text>
+  <line x1="86.00" y1="184.40" x2="550.00" y2="184.40" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="78.00" y="188.40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">160</text>
+  <line x1="86.00" y1="122.00" x2="550.00" y2="122.00" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="78.00" y="126.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">200</text>
+  <text x="42.00" y="278.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#475569" text-anchor="middle" transform="rotate(-90.0 42.00 278.00)">E2E Latency (ms)</text>
+  <rect x="93.50" y="335.13" width="23.00" height="98.87" fill="#C0392B" rx="2.00" opacity="0.88" />
+  <line x1="105.00" y1="335.13" x2="105.00" y2="330.84" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="101.00" y1="331.63" x2="109.00" y2="331.63" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="105.00" cy="330.84" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="119.50" y="351.78" width="23.00" height="82.22" fill="#E67E22" rx="2.00" opacity="0.88" />
+  <line x1="131.00" y1="351.78" x2="131.00" y2="346.19" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="127.00" y1="348.17" x2="135.00" y2="348.17" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="131.00" cy="346.19" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="145.50" y="335.71" width="23.00" height="98.29" fill="#2471A3" rx="2.00" opacity="0.88" />
+  <line x1="157.00" y1="335.71" x2="157.00" y2="325.48" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="153.00" y1="328.32" x2="161.00" y2="328.32" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="157.00" cy="325.48" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="171.50" y="378.36" width="23.00" height="55.64" fill="#1B8A5A" rx="2.00" opacity="0.88" />
+  <line x1="183.00" y1="378.36" x2="183.00" y2="375.73" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="179.00" y1="375.75" x2="187.00" y2="375.75" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="183.00" cy="375.73" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <text x="144.00" y="452.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#0F172A" text-anchor="middle">Symmetric</text>
+  <rect x="209.50" y="241.44" width="23.00" height="192.56" fill="#C0392B" rx="2.00" opacity="0.88" />
+  <line x1="221.00" y1="241.44" x2="221.00" y2="201.88" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="217.00" y1="203.71" x2="225.00" y2="203.71" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="221.00" cy="201.88" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="235.50" y="255.83" width="23.00" height="178.17" fill="#E67E22" rx="2.00" opacity="0.88" />
+  <line x1="247.00" y1="255.83" x2="247.00" y2="215.61" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="243.00" y1="216.05" x2="251.00" y2="216.05" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="247.00" cy="215.61" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="261.50" y="248.30" width="23.00" height="185.70" fill="#2471A3" rx="2.00" opacity="0.88" />
+  <line x1="273.00" y1="248.30" x2="273.00" y2="209.31" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="269.00" y1="211.16" x2="277.00" y2="211.16" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="273.00" cy="209.31" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="287.50" y="293.87" width="23.00" height="140.13" fill="#1B8A5A" rx="2.00" opacity="0.88" />
+  <line x1="299.00" y1="293.87" x2="299.00" y2="253.04" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="295.00" y1="254.82" x2="303.00" y2="254.82" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="299.00" cy="253.04" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <text x="260.00" y="452.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#0F172A" text-anchor="middle">Heavy-Tail</text>
+  <text x="260.00" y="467.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="normal" fill="#047857" text-anchor="middle">Ph3 post-strag p50: 0.2 ms</text>
+  <rect x="325.50" y="206.08" width="23.00" height="227.92" fill="#C0392B" rx="2.00" opacity="0.88" />
+  <line x1="337.00" y1="206.08" x2="337.00" y2="195.71" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="333.00" y1="196.18" x2="341.00" y2="196.18" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="337.00" cy="195.71" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="351.50" y="220.29" width="23.00" height="213.71" fill="#E67E22" rx="2.00" opacity="0.88" />
+  <line x1="363.00" y1="220.29" x2="363.00" y2="208.36" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="359.00" y1="209.40" x2="367.00" y2="209.40" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="363.00" cy="208.36" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="377.50" y="196.96" width="23.00" height="237.04" fill="#2471A3" rx="2.00" opacity="0.88" />
+  <line x1="389.00" y1="196.96" x2="389.00" y2="187.12" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="385.00" y1="187.27" x2="393.00" y2="187.27" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="389.00" cy="187.12" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="403.50" y="244.06" width="23.00" height="189.94" fill="#1B8A5A" rx="2.00" opacity="0.88" />
+  <line x1="415.00" y1="244.06" x2="415.00" y2="232.86" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="411.00" y1="233.22" x2="419.00" y2="233.22" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="415.00" cy="232.86" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <text x="376.00" y="452.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#0F172A" text-anchor="middle">Lex-First (00-libHEIV)</text>
+  <text x="376.00" y="467.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="normal" fill="#047857" text-anchor="middle">Legacy 0% vs SMT 87.5% pre-ver</text>
+  <rect x="441.50" y="205.27" width="23.00" height="228.73" fill="#C0392B" rx="2.00" opacity="0.88" />
+  <line x1="453.00" y1="205.27" x2="453.00" y2="195.40" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="449.00" y1="195.47" x2="457.00" y2="195.47" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="453.00" cy="195.40" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="467.50" y="220.71" width="23.00" height="213.29" fill="#E67E22" rx="2.00" opacity="0.88" />
+  <line x1="479.00" y1="220.71" x2="479.00" y2="207.26" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="475.00" y1="210.11" x2="483.00" y2="210.11" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="479.00" cy="207.26" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="493.50" y="196.65" width="23.00" height="237.35" fill="#2471A3" rx="2.00" opacity="0.88" />
+  <line x1="505.00" y1="196.65" x2="505.00" y2="188.29" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="501.00" y1="189.79" x2="509.00" y2="189.79" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="505.00" cy="188.29" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="519.50" y="243.33" width="23.00" height="190.67" fill="#1B8A5A" rx="2.00" opacity="0.88" />
+  <line x1="531.00" y1="243.33" x2="531.00" y2="231.27" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="527.00" y1="232.56" x2="535.00" y2="232.56" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="531.00" cy="231.27" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <text x="492.00" y="452.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#0F172A" text-anchor="middle">Lex-First (a-openssh)</text>
+  <text x="492.00" y="467.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="normal" fill="#047857" text-anchor="middle">Legacy 0% vs SMT 87.5% pre-ver</text>
+  <rect x="588.00" y="74.00" width="548.00" height="412.00" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.00" rx="8.00" />
+  <text x="604.00" y="98.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A" text-anchor="start">Post-Straggler Finalization Latency (p50 / p95 / p99)</text>
+  <rect x="1015.00" y="83.00" width="107.00" height="20.00" fill="#7C3AED" rx="4.00" />
+  <text x="1068.50" y="96.80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#FFFFFF" text-anchor="middle">TAIL ISOLATION</text>
+  <line x1="650.00" y1="434.00" x2="1114.00" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" />
+  <text x="642.00" y="438.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">0</text>
+  <line x1="650.00" y1="371.60" x2="1114.00" y2="371.60" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="642.00" y="375.60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">12</text>
+  <line x1="650.00" y1="309.20" x2="1114.00" y2="309.20" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="642.00" y="313.20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">24</text>
+  <line x1="650.00" y1="246.80" x2="1114.00" y2="246.80" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="642.00" y="250.80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">36</text>
+  <line x1="650.00" y1="184.40" x2="1114.00" y2="184.40" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="642.00" y="188.40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">48</text>
+  <line x1="650.00" y1="122.00" x2="1114.00" y2="122.00" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="642.00" y="126.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">60</text>
+  <text x="606.00" y="278.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#475569" text-anchor="middle" transform="rotate(-90.0 606.00 278.00)">Post-Straggler (ms)</text>
+  <rect x="657.50" y="233.75" width="23.00" height="200.25" fill="#C0392B" rx="2.00" opacity="0.88" />
+  <line x1="669.00" y1="233.75" x2="669.00" y2="219.51" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="665.00" y1="219.92" x2="673.00" y2="219.92" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="669.00" cy="219.51" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="683.50" y="287.58" width="23.00" height="146.42" fill="#E67E22" rx="2.00" opacity="0.88" />
+  <line x1="695.00" y1="287.58" x2="695.00" y2="268.98" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="691.00" y1="273.89" x2="699.00" y2="273.89" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="695.00" cy="268.98" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="709.50" y="231.06" width="23.00" height="202.94" fill="#2471A3" rx="2.00" opacity="0.88" />
+  <line x1="721.00" y1="231.06" x2="721.00" y2="198.48" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="717.00" y1="210.39" x2="725.00" y2="210.39" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="721.00" cy="198.48" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="735.50" y="378.26" width="23.00" height="55.74" fill="#1B8A5A" rx="2.00" opacity="0.88" />
+  <line x1="747.00" y1="378.26" x2="747.00" y2="366.49" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="743.00" y1="370.22" x2="751.00" y2="370.22" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="747.00" cy="366.49" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <text x="708.00" y="452.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#0F172A" text-anchor="middle">Symmetric</text>
+  <rect x="773.50" y="259.04" width="23.00" height="174.96" fill="#C0392B" rx="2.00" opacity="0.88" />
+  <line x1="785.00" y1="259.04" x2="785.00" y2="253.55" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="781.00" y1="253.90" x2="789.00" y2="253.90" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="785.00" cy="253.55" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="799.50" y="305.74" width="23.00" height="128.26" fill="#E67E22" rx="2.00" opacity="0.88" />
+  <line x1="811.00" y1="305.74" x2="811.00" y2="299.92" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="807.00" y1="301.75" x2="815.00" y2="301.75" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="811.00" cy="299.92" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="825.50" y="284.93" width="23.00" height="149.07" fill="#2471A3" rx="2.00" opacity="0.88" />
+  <line x1="837.00" y1="284.93" x2="837.00" y2="272.40" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="833.00" y1="274.94" x2="841.00" y2="274.94" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="837.00" cy="272.40" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="851.50" y="433.00" width="23.00" height="1.00" fill="#1B8A5A" rx="2.00" opacity="0.88" />
+  <line x1="863.00" y1="433.00" x2="863.00" y2="432.42" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="859.00" y1="432.74" x2="867.00" y2="432.74" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="863.00" cy="432.42" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <text x="824.00" y="452.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#0F172A" text-anchor="middle">Heavy-Tail</text>
+  <text x="824.00" y="467.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="normal" fill="#047857" text-anchor="middle">Ph3 post-strag p50: 0.2 ms</text>
+  <rect x="889.50" y="259.26" width="23.00" height="174.74" fill="#C0392B" rx="2.00" opacity="0.88" />
+  <line x1="901.00" y1="259.26" x2="901.00" y2="256.68" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="897.00" y1="256.69" x2="905.00" y2="256.69" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="901.00" cy="256.68" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="915.50" y="306.93" width="23.00" height="127.07" fill="#E67E22" rx="2.00" opacity="0.88" />
+  <line x1="927.00" y1="306.93" x2="927.00" y2="303.74" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="923.00" y1="304.34" x2="931.00" y2="304.34" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="927.00" cy="303.74" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="941.50" y="236.68" width="23.00" height="197.32" fill="#2471A3" rx="2.00" opacity="0.88" />
+  <line x1="953.00" y1="236.68" x2="953.00" y2="219.51" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="949.00" y1="220.87" x2="957.00" y2="220.87" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="953.00" cy="219.51" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="967.50" y="385.71" width="23.00" height="48.29" fill="#1B8A5A" rx="2.00" opacity="0.88" />
+  <line x1="979.00" y1="385.71" x2="979.00" y2="373.10" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="975.00" y1="374.69" x2="983.00" y2="374.69" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="979.00" cy="373.10" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <text x="940.00" y="452.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#0F172A" text-anchor="middle">Lex-First (00-libHEIV)</text>
+  <text x="940.00" y="467.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="normal" fill="#047857" text-anchor="middle">Legacy 0% vs SMT 87.5% pre-ver</text>
+  <rect x="1005.50" y="258.80" width="23.00" height="175.20" fill="#C0392B" rx="2.00" opacity="0.88" />
+  <line x1="1017.00" y1="258.80" x2="1017.00" y2="253.00" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="1013.00" y1="253.67" x2="1021.00" y2="253.67" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="1017.00" cy="253.00" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="1031.50" y="307.07" width="23.00" height="126.93" fill="#E67E22" rx="2.00" opacity="0.88" />
+  <line x1="1043.00" y1="307.07" x2="1043.00" y2="304.02" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="1039.00" y1="304.35" x2="1047.00" y2="304.35" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="1043.00" cy="304.02" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="1057.50" y="235.02" width="23.00" height="198.98" fill="#2471A3" rx="2.00" opacity="0.88" />
+  <line x1="1069.00" y1="235.02" x2="1069.00" y2="214.93" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="1065.00" y1="219.36" x2="1073.00" y2="219.36" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="1069.00" cy="214.93" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <rect x="1083.50" y="381.76" width="23.00" height="52.24" fill="#1B8A5A" rx="2.00" opacity="0.88" />
+  <line x1="1095.00" y1="381.76" x2="1095.00" y2="356.40" stroke="#0F172A" stroke-width="1.30" />
+  <line x1="1091.00" y1="359.91" x2="1099.00" y2="359.91" stroke="#0F172A" stroke-width="1.40" />
+  <circle cx="1095.00" cy="356.40" r="2.80" fill="#0F172A" stroke="#FFFFFF" stroke-width="0.60" />
+  <text x="1056.00" y="452.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#0F172A" text-anchor="middle">Lex-First (a-openssh)</text>
+  <text x="1056.00" y="467.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="normal" fill="#047857" text-anchor="middle">Legacy 0% vs SMT 87.5% pre-ver</text>
+  <rect x="80.00" y="511.00" width="14.00" height="10.00" fill="#C0392B" rx="2.00" />
+  <text x="100.00" y="520.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="start">Legacy-NAR</text>
+  <rect x="330.00" y="511.00" width="14.00" height="10.00" fill="#E67E22" rx="2.00" />
+  <text x="350.00" y="520.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="start">Legacy-NAR-ParallelSer</text>
+  <rect x="580.00" y="511.00" width="14.00" height="10.00" fill="#2471A3" rx="2.00" />
+  <text x="600.00" y="520.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="start">NarSmt-Phase1-Bridge</text>
+  <rect x="830.00" y="511.00" width="14.00" height="10.00" fill="#1B8A5A" rx="2.00" />
+  <text x="850.00" y="520.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="start">NarSmt-Phase3-Native</text>
+  <text x="580.00" y="544.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="normal" fill="#475569" text-anchor="middle">Bar height = p50 median | horizontal tick = p95 | dark circle = p99 tail  (15 measured epochs per mode x regime, 3 seeds)</text>
+</svg>

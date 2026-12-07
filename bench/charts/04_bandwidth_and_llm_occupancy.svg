@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="560" viewBox="0 0 1160 560">
+  <title>4. Network Delta Bandwidth &amp; 100%-Occupied LLM Builder CPU Tax vs. Churn Rate</title>
+  <rect x="0" y="0" width="1160" height="560" fill="#FFFFFF" />
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.0" font-weight="bold" fill="#0F172A">4. Network Delta Bandwidth &amp; 100%-Occupied LLM Builder CPU Tax vs. Churn Rate</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" fill="#475569">Real 8-process loopback TCP fleet (64 MB archive, 8 hosts) — Merkle delta egress savings &amp; CPU tax crossover (Lean occupancy_cpu_tax_reduction &amp; full_churn_crossover_legacy_wins)</text>
+  <rect x="24.00" y="74.00" width="548.00" height="412.00" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.00" rx="8.00" />
+  <text x="40.00" y="98.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A" text-anchor="start">Network Payload Transferred per Epoch (MB)</text>
+  <rect x="444.50" y="83.00" width="113.50" height="20.00" fill="#0F766E" rx="4.00" />
+  <text x="501.25" y="96.80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#FFFFFF" text-anchor="middle">REAL 8-PROC TCP</text>
+  <line x1="86.00" y1="434.00" x2="550.00" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" />
+  <text x="78.00" y="438.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">0</text>
+  <line x1="86.00" y1="371.60" x2="550.00" y2="371.60" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="78.00" y="375.60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">16</text>
+  <line x1="86.00" y1="309.20" x2="550.00" y2="309.20" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="78.00" y="313.20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">32</text>
+  <line x1="86.00" y1="246.80" x2="550.00" y2="246.80" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="78.00" y="250.80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">48</text>
+  <line x1="86.00" y1="184.40" x2="550.00" y2="184.40" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="78.00" y="188.40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">64</text>
+  <line x1="86.00" y1="122.00" x2="550.00" y2="122.00" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="78.00" y="126.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">80</text>
+  <text x="42.00" y="278.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#475569" text-anchor="middle" transform="rotate(-90.0 42.00 278.00)">Network Transfer (MB / epoch)</text>
+  <line x1="144.00" y1="122.00" x2="144.00" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="144.00" y="452.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.0" font-weight="bold" fill="#0F172A" text-anchor="middle">12.5%</text>
+  <line x1="260.00" y1="122.00" x2="260.00" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="260.00" y="452.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.0" font-weight="bold" fill="#0F172A" text-anchor="middle">25%</text>
+  <line x1="376.00" y1="122.00" x2="376.00" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="376.00" y="452.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.0" font-weight="bold" fill="#0F172A" text-anchor="middle">50%</text>
+  <line x1="492.00" y1="122.00" x2="492.00" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="492.00" y="452.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.0" font-weight="bold" fill="#0F172A" text-anchor="middle">100%</text>
+  <text x="318.00" y="470.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#475569" text-anchor="middle">Per-Epoch Fleet Churn Rate (% of Hosts / Entries Mutated)</text>
+  <polyline points="144.00,184.39 260.00,184.39 376.00,184.39 492.00,184.39" fill="none" stroke="#C0392B" stroke-width="2.60" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="144.00" cy="184.39" r="4.00" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <text x="144.00" y="174.39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#C0392B" text-anchor="middle">64.0 MB</text>
+  <circle cx="260.00" cy="184.39" r="4.00" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="376.00" cy="184.39" r="4.00" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="492.00" cy="184.39" r="4.00" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <text x="492.00" y="174.39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#C0392B" text-anchor="middle">64.0 MB</text>
+  <polyline points="144.00,184.34 260.00,184.34 376.00,184.34 492.00,184.34" fill="none" stroke="#E67E22" stroke-width="2.60" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7,4" />
+  <circle cx="144.00" cy="184.34" r="4.00" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="260.00" cy="184.34" r="4.00" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="376.00" cy="184.34" r="4.00" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="492.00" cy="184.34" r="4.00" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <polyline points="144.00,402.79 260.00,371.58 376.00,309.17 492.00,184.34" fill="none" stroke="#2471A3" stroke-width="2.60" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" />
+  <circle cx="144.00" cy="402.79" r="4.00" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="260.00" cy="371.58" r="4.00" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="376.00" cy="309.17" r="4.00" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="492.00" cy="184.34" r="4.00" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <polyline points="144.00,402.79 260.00,371.58 376.00,309.17 492.00,184.34" fill="none" stroke="#1B8A5A" stroke-width="2.60" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="144.00" cy="402.79" r="4.00" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <text x="144.00" y="418.79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#1B8A5A" text-anchor="middle">8.0 MB</text>
+  <circle cx="260.00" cy="371.58" r="4.00" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <text x="260.00" y="387.58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#1B8A5A" text-anchor="middle">16.0 MB</text>
+  <circle cx="376.00" cy="309.17" r="4.00" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <text x="376.00" y="325.17" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#1B8A5A" text-anchor="middle">32.0 MB</text>
+  <circle cx="492.00" cy="184.34" r="4.00" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <text x="492.00" y="202.34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#1B8A5A" text-anchor="middle">64.0 MB</text>
+  <rect x="100.00" y="176.00" width="198.00" height="42.00" fill="#ECFDF5" stroke="#10B981" stroke-width="1.00" rx="5.00" />
+  <text x="110.00" y="194.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#065F46" text-anchor="start">8.0x egress reduction @ 12.5%</text>
+  <text x="110.00" y="210.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="normal" fill="#047857" text-anchor="start">8.0 MB vs 64.0 MB / epoch</text>
+  <rect x="588.00" y="74.00" width="548.00" height="412.00" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.00" rx="8.00" />
+  <text x="604.00" y="98.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A" text-anchor="start">Total System NAR CPU Tax (ms/epoch) &amp; LLM Occupancy</text>
+  <rect x="982.50" y="83.00" width="139.50" height="20.00" fill="#7C3AED" rx="4.00" />
+  <text x="1052.25" y="96.80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#FFFFFF" text-anchor="middle">CPU TAX &amp; CROSSOVER</text>
+  <line x1="650.00" y1="434.00" x2="1114.00" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" />
+  <text x="642.00" y="438.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">0</text>
+  <line x1="650.00" y1="371.60" x2="1114.00" y2="371.60" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="642.00" y="375.60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">30</text>
+  <line x1="650.00" y1="309.20" x2="1114.00" y2="309.20" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="642.00" y="313.20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">60</text>
+  <line x1="650.00" y1="246.80" x2="1114.00" y2="246.80" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="642.00" y="250.80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">90</text>
+  <line x1="650.00" y1="184.40" x2="1114.00" y2="184.40" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="642.00" y="188.40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">120</text>
+  <line x1="650.00" y1="122.00" x2="1114.00" y2="122.00" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="642.00" y="126.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">150</text>
+  <text x="606.00" y="278.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#475569" text-anchor="middle" transform="rotate(-90.0 606.00 278.00)">Total System NAR CPU (ms / epoch)</text>
+  <rect x="657.50" y="313.93" width="23.00" height="120.07" fill="#C0392B" rx="2.00" />
+  <text x="669.00" y="309.93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="bold" fill="#0F172A" text-anchor="middle">58</text>
+  <rect x="683.50" y="315.68" width="23.00" height="118.32" fill="#E67E22" rx="2.00" />
+  <rect x="709.50" y="348.80" width="23.00" height="85.20" fill="#2471A3" rx="2.00" />
+  <rect x="735.50" y="410.19" width="23.00" height="23.81" fill="#1B8A5A" rx="2.00" />
+  <text x="747.00" y="406.19" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="bold" fill="#0F172A" text-anchor="middle">11</text>
+  <text x="708.00" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="bold" fill="#0F172A" text-anchor="middle">12.5%</text>
+  <text x="708.00" y="466.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#047857" text-anchor="middle">LLM(norm): 97.9%→99.3%</text>
+  <rect x="773.50" y="301.12" width="23.00" height="132.88" fill="#C0392B" rx="2.00" />
+  <text x="785.00" y="297.12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="bold" fill="#0F172A" text-anchor="middle">64</text>
+  <rect x="799.50" y="309.19" width="23.00" height="124.81" fill="#E67E22" rx="2.00" />
+  <rect x="825.50" y="331.96" width="23.00" height="102.04" fill="#2471A3" rx="2.00" />
+  <rect x="851.50" y="389.19" width="23.00" height="44.81" fill="#1B8A5A" rx="2.00" />
+  <text x="863.00" y="385.19" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="bold" fill="#0F172A" text-anchor="middle">22</text>
+  <text x="824.00" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="bold" fill="#0F172A" text-anchor="middle">25%</text>
+  <text x="824.00" y="466.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#047857" text-anchor="middle">LLM(norm): 97.1%→98.5%</text>
+  <rect x="889.50" y="305.25" width="23.00" height="128.75" fill="#C0392B" rx="2.00" />
+  <text x="901.00" y="301.25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="bold" fill="#0F172A" text-anchor="middle">62</text>
+  <rect x="915.50" y="304.48" width="23.00" height="129.52" fill="#E67E22" rx="2.00" />
+  <rect x="941.50" y="281.43" width="23.00" height="152.57" fill="#2471A3" rx="2.00" />
+  <rect x="967.50" y="349.46" width="23.00" height="84.54" fill="#1B8A5A" rx="2.00" />
+  <text x="979.00" y="345.46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="bold" fill="#0F172A" text-anchor="middle">41</text>
+  <text x="940.00" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="bold" fill="#0F172A" text-anchor="middle">50%</text>
+  <text x="940.00" y="466.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#B45309" text-anchor="middle">LLM(norm): 97.4%→96.9%</text>
+  <rect x="1005.50" y="314.81" width="23.00" height="119.19" fill="#C0392B" rx="2.00" />
+  <text x="1017.00" y="310.81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="bold" fill="#0F172A" text-anchor="middle">57</text>
+  <rect x="1031.50" y="310.34" width="23.00" height="123.66" fill="#E67E22" rx="2.00" />
+  <rect x="1057.50" y="218.61" width="23.00" height="215.39" fill="#2471A3" rx="2.00" />
+  <rect x="1083.50" y="267.46" width="23.00" height="166.54" fill="#1B8A5A" rx="2.00" />
+  <text x="1095.00" y="263.46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="bold" fill="#0F172A" text-anchor="middle">80</text>
+  <text x="1056.00" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="bold" fill="#0F172A" text-anchor="middle">100%</text>
+  <text x="1056.00" y="466.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="normal" fill="#B45309" text-anchor="middle">LLM(norm): 98.1%→93.4%</text>
+  <rect x="662.00" y="128.00" width="305.00" height="44.00" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.00" rx="5.00" />
+  <text x="672.00" y="145.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="bold" fill="#92400E" text-anchor="start">12.5% churn: Ph3 cuts CPU 5.0x (+3.7% LLM commits/min)</text>
+  <text x="672.00" y="161.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.2" font-weight="normal" fill="#B45309" text-anchor="start">100% churn: Ph3 zero-trust double-hash &gt; Legacy (honest crossover)</text>
+  <rect x="80.00" y="511.00" width="14.00" height="10.00" fill="#C0392B" rx="2.00" />
+  <text x="100.00" y="520.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="start">Legacy-NAR</text>
+  <rect x="330.00" y="511.00" width="14.00" height="10.00" fill="#E67E22" rx="2.00" />
+  <text x="350.00" y="520.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="start">Legacy-NAR-ParallelSer</text>
+  <rect x="580.00" y="511.00" width="14.00" height="10.00" fill="#2471A3" rx="2.00" />
+  <text x="600.00" y="520.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="start">NarSmt-Phase1-Bridge</text>
+  <rect x="830.00" y="511.00" width="14.00" height="10.00" fill="#1B8A5A" rx="2.00" />
+  <text x="850.00" y="520.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="start">NarSmt-Phase3-Native</text>
+  <text x="580.00" y="544.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.3" font-weight="normal" fill="#475569" text-anchor="middle">LLM(norm) = cadence-normalized occupancy @ 100 ms reference cadence (removes back-to-back window dilution); 100% churn confirms FleetQueueing.full_churn_crossover_legacy_wins.</text>
+</svg>

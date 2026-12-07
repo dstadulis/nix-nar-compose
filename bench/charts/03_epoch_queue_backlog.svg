@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: MIT -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="560" viewBox="0 0 1160 560">
+  <title>3. Periodic Dispatch Queue Instability (Legacy-NAR Explosion vs. MS-SMT Stability)</title>
+  <rect x="0" y="0" width="1160" height="560" fill="#FFFFFF" />
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.0" font-weight="bold" fill="#0F172A">3. Periodic Dispatch Queue Instability (Legacy-NAR Explosion vs. MS-SMT Stability)</text>
+  <text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" fill="#475569">Left: Real 8-process 128 MB fleet at ΔT=90 ms (12 epochs) | Right: Hardware-calibrated 1 GB WAN fleet (16 hosts, 10% churn) — Lean queue_stability_separation</text>
+  <rect x="24.00" y="74.00" width="548.00" height="412.00" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.00" rx="8.00" />
+  <text x="40.00" y="98.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A" text-anchor="start">Real Queue Backlog Over Epochs (128 MB, ΔT = 90 ms)</text>
+  <rect x="444.50" y="83.00" width="113.50" height="20.00" fill="#0F766E" rx="4.00" />
+  <text x="501.25" y="96.80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#FFFFFF" text-anchor="middle">REAL 8-PROC TCP</text>
+  <line x1="86.00" y1="434.00" x2="550.00" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" />
+  <text x="78.00" y="438.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">0</text>
+  <line x1="86.00" y1="371.60" x2="550.00" y2="371.60" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="78.00" y="375.60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">160</text>
+  <line x1="86.00" y1="309.20" x2="550.00" y2="309.20" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="78.00" y="313.20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">320</text>
+  <line x1="86.00" y1="246.80" x2="550.00" y2="246.80" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="78.00" y="250.80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">480</text>
+  <line x1="86.00" y1="184.40" x2="550.00" y2="184.40" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="78.00" y="188.40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">640</text>
+  <line x1="86.00" y1="122.00" x2="550.00" y2="122.00" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="78.00" y="126.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">800</text>
+  <text x="40.00" y="278.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#475569" text-anchor="middle" transform="rotate(-90.0 40.00 278.00)">Queue Backlog (ms)</text>
+  <line x1="86.00" y1="122.00" x2="86.00" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="86.00" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">1</text>
+  <line x1="128.18" y1="122.00" x2="128.18" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="128.18" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">2</text>
+  <line x1="170.36" y1="122.00" x2="170.36" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="170.36" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">3</text>
+  <line x1="212.55" y1="122.00" x2="212.55" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="212.55" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">4</text>
+  <line x1="254.73" y1="122.00" x2="254.73" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="254.73" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">5</text>
+  <line x1="296.91" y1="122.00" x2="296.91" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="296.91" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">6</text>
+  <line x1="339.09" y1="122.00" x2="339.09" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="339.09" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">7</text>
+  <line x1="381.27" y1="122.00" x2="381.27" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="381.27" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">8</text>
+  <line x1="423.45" y1="122.00" x2="423.45" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="423.45" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">9</text>
+  <line x1="465.64" y1="122.00" x2="465.64" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="465.64" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">10</text>
+  <line x1="507.82" y1="122.00" x2="507.82" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="507.82" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">11</text>
+  <line x1="550.00" y1="122.00" x2="550.00" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="550.00" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">12</text>
+  <text x="318.00" y="469.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#475569" text-anchor="middle">Periodic Dispatch Epoch #</text>
+  <polyline points="86.00,415.93 128.18,399.89 170.36,384.86 212.55,368.56 254.73,351.24 296.91,335.30 339.09,315.84 381.27,294.82 423.45,275.64 465.64,259.40 507.82,241.96 550.00,224.10" fill="none" stroke="#C0392B" stroke-width="2.60" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="86.00" cy="415.93" r="3.20" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="128.18" cy="399.89" r="3.20" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="170.36" cy="384.86" r="3.20" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="212.55" cy="368.56" r="3.20" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="254.73" cy="351.24" r="3.20" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="296.91" cy="335.30" r="3.20" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="339.09" cy="315.84" r="3.20" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="381.27" cy="294.82" r="3.20" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="423.45" cy="275.64" r="3.20" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="465.64" cy="259.40" r="3.20" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="507.82" cy="241.96" r="3.20" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="550.00" cy="224.10" r="3.20" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <polyline points="86.00,434.00 128.18,434.00 170.36,434.00 212.55,434.00 254.73,434.00 296.91,434.00 339.09,434.00 381.27,432.60 423.45,434.00 465.64,434.00 507.82,434.00 550.00,434.00" fill="none" stroke="#E67E22" stroke-width="2.60" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7,4" />
+  <circle cx="86.00" cy="434.00" r="3.20" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="128.18" cy="434.00" r="3.20" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="170.36" cy="434.00" r="3.20" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="212.55" cy="434.00" r="3.20" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="254.73" cy="434.00" r="3.20" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="296.91" cy="434.00" r="3.20" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="339.09" cy="434.00" r="3.20" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="381.27" cy="432.60" r="3.20" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="423.45" cy="434.00" r="3.20" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="465.64" cy="434.00" r="3.20" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="507.82" cy="434.00" r="3.20" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="550.00" cy="434.00" r="3.20" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <polyline points="86.00,428.93 128.18,422.25 170.36,418.56 212.55,410.09 254.73,404.19 296.91,395.64 339.09,393.42 381.27,390.56 423.45,386.06 465.64,382.68 507.82,373.32 550.00,369.16" fill="none" stroke="#2471A3" stroke-width="2.60" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" />
+  <circle cx="86.00" cy="428.93" r="3.20" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="128.18" cy="422.25" r="3.20" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="170.36" cy="418.56" r="3.20" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="212.55" cy="410.09" r="3.20" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="254.73" cy="404.19" r="3.20" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="296.91" cy="395.64" r="3.20" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="339.09" cy="393.42" r="3.20" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="381.27" cy="390.56" r="3.20" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="423.45" cy="386.06" r="3.20" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="465.64" cy="382.68" r="3.20" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="507.82" cy="373.32" r="3.20" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="550.00" cy="369.16" r="3.20" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <polyline points="86.00,434.00 128.18,434.00 170.36,434.00 212.55,434.00 254.73,434.00 296.91,434.00 339.09,434.00 381.27,434.00 423.45,434.00 465.64,434.00 507.82,434.00 550.00,434.00" fill="none" stroke="#1B8A5A" stroke-width="2.60" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="86.00" cy="434.00" r="3.20" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="128.18" cy="434.00" r="3.20" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="170.36" cy="434.00" r="3.20" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="212.55" cy="434.00" r="3.20" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="254.73" cy="434.00" r="3.20" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="296.91" cy="434.00" r="3.20" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="339.09" cy="434.00" r="3.20" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="381.27" cy="434.00" r="3.20" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="423.45" cy="434.00" r="3.20" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="465.64" cy="434.00" r="3.20" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="507.82" cy="434.00" r="3.20" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="550.00" cy="434.00" r="3.20" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <rect x="98.00" y="130.00" width="265.00" height="92.00" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.00" rx="5.00" opacity="0.95" />
+  <text x="108.00" y="150.00" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="bold" fill="#C0392B" text-anchor="start">Legacy-NAR    ρ=1.50 | miss=100% (UNSTABLE)</text>
+  <text x="108.00" y="170.00" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="bold" fill="#E67E22" text-anchor="start">Legacy-ParSer ρ=0.96 | miss=  8% (STABLE)</text>
+  <text x="108.00" y="190.00" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="bold" fill="#2471A3" text-anchor="start">NarSmt-Ph1    ρ=1.15 | miss=100% (UNSTABLE)</text>
+  <text x="108.00" y="210.00" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.6" font-weight="bold" fill="#1B8A5A" text-anchor="start">NarSmt-Ph3    ρ=0.55 | miss=  0% (STABLE)</text>
+  <rect x="588.00" y="74.00" width="548.00" height="412.00" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.00" rx="8.00" />
+  <text x="604.00" y="98.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#0F172A" text-anchor="start">Utilization ρ vs. Dispatch Period ΔT (1 GB WAN, 16 Hosts)</text>
+  <rect x="1015.00" y="83.00" width="107.00" height="20.00" fill="#B45309" rx="4.00" />
+  <text x="1068.50" y="96.80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#FFFFFF" text-anchor="middle">CALIBRATED DES</text>
+  <rect x="650.00" y="122.00" width="464.00" height="234.00" fill="#FEF2F2" opacity="0.75" />
+  <rect x="650.00" y="356.00" width="464.00" height="78.00" fill="#ECFDF5" opacity="0.75" />
+  <rect x="677.46" y="122.00" width="295.03" height="312.00" fill="#DBEAFE" opacity="0.35" />
+  <text x="824.98" y="140.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#1E40AF" text-anchor="middle">Queue Stability Separation Window</text>
+  <text x="824.98" y="154.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="normal" fill="#1D4ED8" text-anchor="middle">ΔT ∈ [2.49s, 9.27s)</text>
+  <line x1="650.00" y1="434.00" x2="1114.00" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" />
+  <text x="642.00" y="438.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">0.0</text>
+  <line x1="650.00" y1="371.60" x2="1114.00" y2="371.60" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="642.00" y="375.60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">0.8</text>
+  <line x1="650.00" y1="309.20" x2="1114.00" y2="309.20" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="642.00" y="313.20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">1.6</text>
+  <line x1="650.00" y1="246.80" x2="1114.00" y2="246.80" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="642.00" y="250.80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">2.4</text>
+  <line x1="650.00" y1="184.40" x2="1114.00" y2="184.40" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="642.00" y="188.40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">3.2</text>
+  <line x1="650.00" y1="122.00" x2="1114.00" y2="122.00" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3" />
+  <text x="642.00" y="126.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#475569" text-anchor="end">4.0</text>
+  <line x1="650.00" y1="356.00" x2="1114.00" y2="356.00" stroke="#991B1B" stroke-width="1.80" stroke-dasharray="6,4" />
+  <text x="1108.00" y="350.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="bold" fill="#991B1B" text-anchor="end">Stability Wall (ρ = 1.0)</text>
+  <text x="606.00" y="278.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#475569" text-anchor="middle" transform="rotate(-90.0 606.00 278.00)">Utilization ρ = E[S] / ΔT</text>
+  <line x1="656.09" y1="122.00" x2="656.09" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="656.09" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">2s</text>
+  <line x1="743.15" y1="122.00" x2="743.15" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="743.15" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">4s</text>
+  <line x1="830.20" y1="122.00" x2="830.20" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="830.20" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">6s</text>
+  <line x1="917.26" y1="122.00" x2="917.26" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="917.26" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">8s</text>
+  <line x1="1004.31" y1="122.00" x2="1004.31" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="1004.31" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">10s</text>
+  <line x1="1091.37" y1="122.00" x2="1091.37" y2="434.00" stroke="#E2E8F0" stroke-width="1.00" opacity="0.45" />
+  <text x="1091.37" y="451.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="normal" fill="#475569" text-anchor="middle">12s</text>
+  <text x="882.00" y="469.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.0" font-weight="normal" fill="#475569" text-anchor="middle">Periodic Orchestrator Dispatch Cadence ΔT_epoch (s)</text>
+  <polyline points="650.00,122.00 693.09,180.32 730.96,239.65 780.58,285.24 839.78,317.76 871.99,330.12 932.49,347.41 1013.02,363.12 1114.00,376.26" fill="none" stroke="#C0392B" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="650.00" cy="122.00" r="3.00" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="693.09" cy="180.32" r="3.00" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="730.96" cy="239.65" r="3.00" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="780.58" cy="285.24" r="3.00" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="839.78" cy="317.76" r="3.00" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="871.99" cy="330.12" r="3.00" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="932.49" cy="347.41" r="3.00" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="1013.02" cy="363.12" r="3.00" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="1114.00" cy="376.26" r="3.00" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.20" />
+  <polyline points="650.00,122.00 693.09,183.67 730.96,242.21 780.58,287.20 839.78,319.30 871.99,331.49 932.49,348.56 1013.02,364.06 1114.00,377.01" fill="none" stroke="#E67E22" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7,4" />
+  <circle cx="650.00" cy="122.00" r="3.00" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="693.09" cy="183.67" r="3.00" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="730.96" cy="242.21" r="3.00" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="780.58" cy="287.20" r="3.00" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="839.78" cy="319.30" r="3.00" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="871.99" cy="331.49" r="3.00" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="932.49" cy="348.56" r="3.00" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="1013.02" cy="364.06" r="3.00" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="1114.00" cy="377.01" r="3.00" fill="#E67E22" stroke="#FFFFFF" stroke-width="1.20" />
+  <polyline points="650.00,315.68 693.09,356.78 730.96,374.84 780.58,388.71 839.78,398.62 871.99,402.38 932.49,407.64 1013.02,412.43 1114.00,416.42" fill="none" stroke="#2471A3" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" />
+  <circle cx="650.00" cy="315.68" r="3.00" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="693.09" cy="356.78" r="3.00" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="730.96" cy="374.84" r="3.00" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="780.58" cy="388.71" r="3.00" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="839.78" cy="398.62" r="3.00" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="871.99" cy="402.38" r="3.00" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="932.49" cy="407.64" r="3.00" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="1013.02" cy="412.43" r="3.00" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="1114.00" cy="416.42" r="3.00" fill="#2471A3" stroke="#FFFFFF" stroke-width="1.20" />
+  <polyline points="650.00,329.54 693.09,365.83 730.96,381.77 780.58,394.02 839.78,402.76 871.99,406.08 932.49,410.73 1013.02,414.95 1114.00,418.48" fill="none" stroke="#1B8A5A" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="650.00" cy="329.54" r="3.00" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="693.09" cy="365.83" r="3.00" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="730.96" cy="381.77" r="3.00" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="780.58" cy="394.02" r="3.00" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="839.78" cy="402.76" r="3.00" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="871.99" cy="406.08" r="3.00" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="932.49" cy="410.73" r="3.00" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="1013.02" cy="414.95" r="3.00" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <circle cx="1114.00" cy="418.48" r="3.00" fill="#1B8A5A" stroke="#FFFFFF" stroke-width="1.20" />
+  <rect x="80.00" y="511.00" width="14.00" height="10.00" fill="#C0392B" rx="2.00" />
+  <text x="100.00" y="520.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="start">Legacy-NAR</text>
+  <rect x="330.00" y="511.00" width="14.00" height="10.00" fill="#E67E22" rx="2.00" />
+  <text x="350.00" y="520.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="start">Legacy-NAR-ParallelSer</text>
+  <rect x="580.00" y="511.00" width="14.00" height="10.00" fill="#2471A3" rx="2.00" />
+  <text x="600.00" y="520.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="start">NarSmt-Phase1-Bridge</text>
+  <rect x="830.00" y="511.00" width="14.00" height="10.00" fill="#1B8A5A" rx="2.00" />
+  <text x="850.00" y="520.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="start">NarSmt-Phase3-Native</text>
+  <text x="580.00" y="544.00" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="normal" fill="#475569" text-anchor="middle">At ρ &gt; 1.0, backlog grows ≥ e·(S − ΔT) unboundedly; at ρ &lt; 1.0, periodic snapshots clear with 0.0 ms steady-state backlog.</text>
+</svg>

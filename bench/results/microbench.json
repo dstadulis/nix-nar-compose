@@ -1,0 +1,695 @@
+{
+  "metadata": {
+    "schema_version": "1.0",
+    "os": "Darwin",
+    "arch": "arm64",
+    "cpu_count": 18,
+    "python_version": "3.15.2",
+    "openssl_version": "OpenSSL 4.1.1 1 Dec 2026",
+    "warmup_runs": 3,
+    "measured_runs": 10,
+    "total_bench_wall_sec": 1.841
+  },
+  "calibration_summary": {
+    "sha256_single_core_mb_s": 3104.2782,
+    "sha256_single_core_1mb_mb_s": 3154.3754,
+    "sha256_parallel_aggregate_mb_s": 23459.2126,
+    "sha256_parallel_workers": 8,
+    "nar_serialize_mixed_mb_s": 7839.8529,
+    "nar_serialize_large_mb_s": 9064.6762,
+    "nar_serialize_small_mb_s": 4880.0728,
+    "pwrite_buffered_64mb_mb_s": 9921.1589,
+    "pwrite_fsync_64mb_mb_s": 4618.2049,
+    "mssmt_branch_hash_us": 0.3193,
+    "mssmt_leaf_hash_1mb_mb_s": 3165.0205,
+    "mssmt_compact_insert_us_n8": 2.0521,
+    "mssmt_compact_insert_us_n64": 3.9107,
+    "mssmt_compact_insert_us_n512": 6.102,
+    "mssmt_compact_insert_us_n4096": 7.9558,
+    "mssmt_compact_merge_us_n8": 3.9615,
+    "mssmt_compact_merge_us_n64": 37.0288,
+    "mssmt_compact_merge_us_n512": 306.6929,
+    "mssmt_compact_merge_us_n4096": 2707.3486,
+    "mssmt_compact_prefix_merge_us_n64": 3.5153,
+    "mssmt_compact_prefix_merge_us_n4096": 7.415,
+    "mssmt_compact_proof_extract_us_n64": 0.7809,
+    "mssmt_compact_proof_verify_us_n64": 3.9418,
+    "mssmt_compact_proof_wire_bytes_n64": 280.81,
+    "mssmt_compact_proof_wire_bytes_n4096": 595.25,
+    "mssmt_exact_d144_verify_us": 67.1589,
+    "mssmt_exact_d288_verify_us": 141.6521,
+    "mssmt_exact_d144_compressed_wire_bytes": 287.5,
+    "mssmt_exact_d288_compressed_wire_bytes": 287.5
+  },
+  "sha256_throughput": {
+    "single_core": {
+      "64KB": {
+        "total_bytes": 4194304,
+        "mean_mb_s": 3127.676,
+        "std_mb_s": 33.7367,
+        "p50_mb_s": 3113.5539,
+        "p95_mb_s": 3182.0936,
+        "ci95_low_mb_s": 3103.5417,
+        "ci95_high_mb_s": 3151.8102,
+        "mean_ms": 1.279,
+        "p50_ms": 1.2847,
+        "p95_ms": 1.2916,
+        "buffer_bytes": 65536,
+        "reps_per_run": 64
+      },
+      "1MB": {
+        "total_bytes": 8388608,
+        "mean_mb_s": 3154.3754,
+        "std_mb_s": 14.5631,
+        "p50_mb_s": 3153.5899,
+        "p95_mb_s": 3179.0718,
+        "ci95_low_mb_s": 3143.9574,
+        "ci95_high_mb_s": 3164.7934,
+        "mean_ms": 2.5362,
+        "p50_ms": 2.5368,
+        "p95_ms": 2.5494,
+        "buffer_bytes": 1048576,
+        "reps_per_run": 8
+      },
+      "16MB": {
+        "total_bytes": 16777216,
+        "mean_mb_s": 3144.4705,
+        "std_mb_s": 17.5036,
+        "p50_mb_s": 3143.4828,
+        "p95_mb_s": 3171.9464,
+        "ci95_low_mb_s": 3131.949,
+        "ci95_high_mb_s": 3156.9921,
+        "mean_ms": 5.0884,
+        "p50_ms": 5.0899,
+        "p95_ms": 5.1116,
+        "buffer_bytes": 16777216,
+        "reps_per_run": 1
+      },
+      "64MB": {
+        "total_bytes": 67108864,
+        "mean_mb_s": 3104.2782,
+        "std_mb_s": 59.1923,
+        "p50_mb_s": 3123.5792,
+        "p95_mb_s": 3156.3034,
+        "ci95_low_mb_s": 3061.9337,
+        "ci95_high_mb_s": 3146.6227,
+        "mean_ms": 20.6236,
+        "p50_ms": 20.4895,
+        "p95_ms": 21.3056,
+        "buffer_bytes": 67108864,
+        "reps_per_run": 1
+      }
+    },
+    "multi_process_parallel": {
+      "workers": 8,
+      "per_worker_bytes": 33554432,
+      "total_bytes": 268435456,
+      "aggregate_mean_mb_s": 23459.2126,
+      "aggregate_p50_mb_s": 23230.8403,
+      "aggregate_p95_mb_s": 24492.6221,
+      "ci95_low_mb_s": 22509.7682,
+      "ci95_high_mb_s": 24408.657,
+      "per_worker_mean_mb_s": 2932.4016,
+      "speedup_vs_single_core": 7.557
+    }
+  },
+  "nar_serialization": {
+    "small_files_1024x4kb": {
+      "total_bytes": 4391008,
+      "mean_mb_s": 4880.0728,
+      "std_mb_s": 78.5698,
+      "p50_mb_s": 4905.0644,
+      "p95_mb_s": 4952.51,
+      "ci95_low_mb_s": 4823.8663,
+      "ci95_high_mb_s": 4936.2793,
+      "mean_ms": 0.8583,
+      "p50_ms": 0.8537,
+      "p95_ms": 0.8818,
+      "file_count": 1024,
+      "serialized_nar_bytes": 4391008
+    },
+    "mixed_pkg_64x256kb": {
+      "total_bytes": 16790112,
+      "mean_mb_s": 7839.8529,
+      "std_mb_s": 611.8587,
+      "p50_mb_s": 7750.5586,
+      "p95_mb_s": 8872.8109,
+      "ci95_low_mb_s": 7402.1473,
+      "ci95_high_mb_s": 8277.5585,
+      "mean_ms": 2.0531,
+      "p50_ms": 2.0663,
+      "p95_ms": 2.2259,
+      "file_count": 64,
+      "serialized_nar_bytes": 16790112
+    },
+    "large_blobs_16x4mb": {
+      "total_bytes": 67112544,
+      "mean_mb_s": 9064.6762,
+      "std_mb_s": 242.3889,
+      "p50_mb_s": 9198.2748,
+      "p95_mb_s": 9250.3629,
+      "ci95_low_mb_s": 8891.2784,
+      "ci95_high_mb_s": 9238.074,
+      "mean_ms": 7.0654,
+      "p50_ms": 6.9582,
+      "p95_ms": 7.3742,
+      "file_count": 16,
+      "serialized_nar_bytes": 67112544
+    }
+  },
+  "mssmt_primitives": {
+    "branch_hash": {
+      "ops_per_call": 2000,
+      "ops_per_sec_mean": 3139211.0382,
+      "ops_per_sec_p50": 3141812.1191,
+      "us_per_op_mean": 0.3193,
+      "us_per_op_std": 0.0159,
+      "us_per_op_p50": 0.3186,
+      "us_per_op_p95": 0.3395,
+      "ci95_low_us": 0.3079,
+      "ci95_high_us": 0.3306
+    },
+    "leaf_hash_small_256b": {
+      "ops_per_call": 1000,
+      "ops_per_sec_mean": 2819577.6662,
+      "ops_per_sec_p50": 2823695.3409,
+      "us_per_op_mean": 0.3548,
+      "us_per_op_std": 0.0062,
+      "us_per_op_p50": 0.3541,
+      "us_per_op_p95": 0.3641,
+      "ci95_low_us": 0.3503,
+      "ci95_high_us": 0.3592
+    },
+    "leaf_hash_64kb": {
+      "total_bytes": 4194304,
+      "mean_mb_s": 3115.8863,
+      "std_mb_s": 40.6968,
+      "p50_mb_s": 3112.1838,
+      "p95_mb_s": 3174.2716,
+      "ci95_low_mb_s": 3086.7729,
+      "ci95_high_mb_s": 3144.9996,
+      "mean_ms": 1.2839,
+      "p50_ms": 1.2853,
+      "p95_ms": 1.3074
+    },
+    "leaf_hash_1mb": {
+      "total_bytes": 16777216,
+      "mean_mb_s": 3165.0205,
+      "std_mb_s": 63.0562,
+      "p50_mb_s": 3137.8196,
+      "p95_mb_s": 3274.1867,
+      "ci95_low_mb_s": 3119.912,
+      "ci95_high_mb_s": 3210.129,
+      "mean_ms": 5.057,
+      "p50_ms": 5.0991,
+      "p95_ms": 5.1327
+    },
+    "compacted_mssmt": {
+      "8": {
+        "entries": 8,
+        "max_bytes": 32,
+        "bit_depth": 288,
+        "insert_update": {
+          "ops_per_call": 8,
+          "ops_per_sec_mean": 488308.6865,
+          "ops_per_sec_p50": 499361.1919,
+          "us_per_op_mean": 2.0521,
+          "us_per_op_std": 0.0995,
+          "us_per_op_p50": 2.0026,
+          "us_per_op_p95": 2.2133,
+          "ci95_low_us": 1.9808,
+          "ci95_high_us": 2.1233
+        },
+        "merge_disjoint_halves": {
+          "ops_per_call": 50,
+          "ops_per_sec_mean": 252781.9442,
+          "ops_per_sec_p50": 252737.756,
+          "us_per_op_mean": 3.9615,
+          "us_per_op_std": 0.1547,
+          "us_per_op_p50": 3.9567,
+          "us_per_op_p95": 4.1481,
+          "ci95_low_us": 3.8508,
+          "ci95_high_us": 4.0722
+        },
+        "merge_prefix_disjoint_halves": {
+          "ops_per_call": 200,
+          "ops_per_sec_mean": 1582607.404,
+          "ops_per_sec_p50": 1590457.6613,
+          "us_per_op_mean": 0.6321,
+          "us_per_op_std": 0.0129,
+          "us_per_op_p50": 0.6287,
+          "us_per_op_p95": 0.6535,
+          "ci95_low_us": 0.6229,
+          "ci95_high_us": 0.6413
+        },
+        "extract_proof": {
+          "ops_per_call": 8,
+          "ops_per_sec_mean": 1847571.2501,
+          "ops_per_sec_p50": 1811410.4418,
+          "us_per_op_mean": 0.5443,
+          "us_per_op_std": 0.042,
+          "us_per_op_p50": 0.5521,
+          "us_per_op_p95": 0.5937,
+          "ci95_low_us": 0.5142,
+          "ci95_high_us": 0.5743,
+          "avg_proof_wire_bytes": 133.0,
+          "avg_branch_steps": 3.0
+        },
+        "verify_inclusion": {
+          "ops_per_call": 8,
+          "ops_per_sec_mean": 457927.0164,
+          "ops_per_sec_p50": 458227.6005,
+          "us_per_op_mean": 2.1838,
+          "us_per_op_std": 0.0145,
+          "us_per_op_p50": 2.1823,
+          "us_per_op_p95": 2.2041,
+          "ci95_low_us": 2.1735,
+          "ci95_high_us": 2.1942
+        },
+        "proof_left_offset": {
+          "ops_per_call": 8,
+          "ops_per_sec_mean": 11596970.7249,
+          "ops_per_sec_p50": 11995021.6145,
+          "us_per_op_mean": 0.0864,
+          "us_per_op_std": 0.0044,
+          "us_per_op_p50": 0.0834,
+          "us_per_op_p95": 0.0937,
+          "ci95_low_us": 0.0833,
+          "ci95_high_us": 0.0896
+        }
+      },
+      "64": {
+        "entries": 64,
+        "max_bytes": 32,
+        "bit_depth": 288,
+        "insert_update": {
+          "ops_per_call": 64,
+          "ops_per_sec_mean": 255719.4042,
+          "ops_per_sec_p50": 256277.9435,
+          "us_per_op_mean": 3.9107,
+          "us_per_op_std": 0.0303,
+          "us_per_op_p50": 3.902,
+          "us_per_op_p95": 3.9561,
+          "ci95_low_us": 3.8891,
+          "ci95_high_us": 3.9324
+        },
+        "merge_disjoint_halves": {
+          "ops_per_call": 50,
+          "ops_per_sec_mean": 27025.8442,
+          "ops_per_sec_p50": 27249.1809,
+          "us_per_op_mean": 37.0288,
+          "us_per_op_std": 1.0863,
+          "us_per_op_p50": 36.6987,
+          "us_per_op_p95": 38.8374,
+          "ci95_low_us": 36.2517,
+          "ci95_high_us": 37.806
+        },
+        "merge_prefix_disjoint_halves": {
+          "ops_per_call": 200,
+          "ops_per_sec_mean": 284481.3475,
+          "ops_per_sec_p50": 284242.5078,
+          "us_per_op_mean": 3.5153,
+          "us_per_op_std": 0.0198,
+          "us_per_op_p50": 3.5181,
+          "us_per_op_p95": 3.5431,
+          "ci95_low_us": 3.5011,
+          "ci95_high_us": 3.5295
+        },
+        "extract_proof": {
+          "ops_per_call": 64,
+          "ops_per_sec_mean": 1281134.3588,
+          "ops_per_sec_p50": 1289674.0693,
+          "us_per_op_mean": 0.7809,
+          "us_per_op_std": 0.0163,
+          "us_per_op_p50": 0.7754,
+          "us_per_op_p95": 0.8069,
+          "ci95_low_us": 0.7692,
+          "ci95_high_us": 0.7925,
+          "avg_proof_wire_bytes": 280.81,
+          "avg_branch_steps": 6.44
+        },
+        "verify_inclusion": {
+          "ops_per_call": 64,
+          "ops_per_sec_mean": 253796.767,
+          "ops_per_sec_p50": 253068.8459,
+          "us_per_op_mean": 3.9418,
+          "us_per_op_std": 0.0852,
+          "us_per_op_p50": 3.9515,
+          "us_per_op_p95": 4.0688,
+          "ci95_low_us": 3.8809,
+          "ci95_high_us": 4.0027
+        },
+        "proof_left_offset": {
+          "ops_per_call": 64,
+          "ops_per_sec_mean": 6909123.6871,
+          "ops_per_sec_p50": 7095032.8207,
+          "us_per_op_mean": 0.1452,
+          "us_per_op_std": 0.0095,
+          "us_per_op_p50": 0.1409,
+          "us_per_op_p95": 0.1634,
+          "ci95_low_us": 0.1384,
+          "ci95_high_us": 0.1521
+        }
+      },
+      "512": {
+        "entries": 512,
+        "max_bytes": 32,
+        "bit_depth": 288,
+        "insert_update": {
+          "ops_per_call": 100,
+          "ops_per_sec_mean": 163903.7173,
+          "ops_per_sec_p50": 164260.0909,
+          "us_per_op_mean": 6.102,
+          "us_per_op_std": 0.0745,
+          "us_per_op_p50": 6.0879,
+          "us_per_op_p95": 6.2171,
+          "ci95_low_us": 6.0487,
+          "ci95_high_us": 6.1552
+        },
+        "merge_disjoint_halves": {
+          "ops_per_call": 10,
+          "ops_per_sec_mean": 3262.2587,
+          "ops_per_sec_p50": 3294.9954,
+          "us_per_op_mean": 306.6929,
+          "us_per_op_std": 7.4054,
+          "us_per_op_p50": 303.4937,
+          "us_per_op_p95": 319.3846,
+          "ci95_low_us": 301.3953,
+          "ci95_high_us": 311.9905
+        },
+        "merge_prefix_disjoint_halves": {
+          "ops_per_call": 200,
+          "ops_per_sec_mean": 166044.5146,
+          "ops_per_sec_p50": 166012.5278,
+          "us_per_op_mean": 6.0227,
+          "us_per_op_std": 0.0388,
+          "us_per_op_p50": 6.0236,
+          "us_per_op_p95": 6.0679,
+          "ci95_low_us": 5.9949,
+          "ci95_high_us": 6.0505
+        },
+        "extract_proof": {
+          "ops_per_call": 64,
+          "ops_per_sec_mean": 960789.5075,
+          "ops_per_sec_p50": 965732.6569,
+          "us_per_op_mean": 1.0411,
+          "us_per_op_std": 0.0179,
+          "us_per_op_p50": 1.0355,
+          "us_per_op_p95": 1.0729,
+          "ci95_low_us": 1.0283,
+          "ci95_high_us": 1.0539,
+          "avg_proof_wire_bytes": 430.64,
+          "avg_branch_steps": 9.92
+        },
+        "verify_inclusion": {
+          "ops_per_call": 64,
+          "ops_per_sec_mean": 175097.2042,
+          "ops_per_sec_p50": 176785.6912,
+          "us_per_op_mean": 5.7151,
+          "us_per_op_std": 0.1641,
+          "us_per_op_p50": 5.6566,
+          "us_per_op_p95": 5.9924,
+          "ci95_low_us": 5.5977,
+          "ci95_high_us": 5.8325
+        },
+        "proof_left_offset": {
+          "ops_per_call": 64,
+          "ops_per_sec_mean": 5413417.5673,
+          "ops_per_sec_p50": 5417984.6723,
+          "us_per_op_mean": 0.1848,
+          "us_per_op_std": 0.0029,
+          "us_per_op_p50": 0.1846,
+          "us_per_op_p95": 0.1898,
+          "ci95_low_us": 0.1827,
+          "ci95_high_us": 0.1869
+        }
+      },
+      "4096": {
+        "entries": 4096,
+        "max_bytes": 32,
+        "bit_depth": 288,
+        "insert_update": {
+          "ops_per_call": 100,
+          "ops_per_sec_mean": 125720.4497,
+          "ops_per_sec_p50": 126076.908,
+          "us_per_op_mean": 7.9558,
+          "us_per_op_std": 0.1216,
+          "us_per_op_p50": 7.9317,
+          "us_per_op_p95": 8.1673,
+          "ci95_low_us": 7.8688,
+          "ci95_high_us": 8.0428
+        },
+        "merge_disjoint_halves": {
+          "ops_per_call": 3,
+          "ops_per_sec_mean": 375.5691,
+          "ops_per_sec_p50": 392.9304,
+          "us_per_op_mean": 2707.3486,
+          "us_per_op_std": 427.5117,
+          "us_per_op_p50": 2544.986,
+          "us_per_op_p95": 3414.4298,
+          "ci95_low_us": 2401.5194,
+          "ci95_high_us": 3013.1779
+        },
+        "merge_prefix_disjoint_halves": {
+          "ops_per_call": 200,
+          "ops_per_sec_mean": 134926.4352,
+          "ops_per_sec_p50": 135154.1844,
+          "us_per_op_mean": 7.415,
+          "us_per_op_std": 0.1719,
+          "us_per_op_p50": 7.399,
+          "us_per_op_p95": 7.7054,
+          "ci95_low_us": 7.292,
+          "ci95_high_us": 7.538
+        },
+        "extract_proof": {
+          "ops_per_call": 64,
+          "ops_per_sec_mean": 708438.2076,
+          "ops_per_sec_p50": 712438.2159,
+          "us_per_op_mean": 1.4128,
+          "us_per_op_std": 0.0446,
+          "us_per_op_p50": 1.4036,
+          "us_per_op_p95": 1.4655,
+          "ci95_low_us": 1.3809,
+          "ci95_high_us": 1.4447,
+          "avg_proof_wire_bytes": 595.25,
+          "avg_branch_steps": 13.75
+        },
+        "verify_inclusion": {
+          "ops_per_call": 64,
+          "ops_per_sec_mean": 126533.4235,
+          "ops_per_sec_p50": 127243.8196,
+          "us_per_op_mean": 7.906,
+          "us_per_op_std": 0.1632,
+          "us_per_op_p50": 7.8591,
+          "us_per_op_p95": 8.1766,
+          "ci95_low_us": 7.7893,
+          "ci95_high_us": 8.0227
+        },
+        "proof_left_offset": {
+          "ops_per_call": 64,
+          "ops_per_sec_mean": 3746783.3344,
+          "ops_per_sec_p50": 3751047.8966,
+          "us_per_op_mean": 0.2674,
+          "us_per_op_std": 0.0123,
+          "us_per_op_p50": 0.2666,
+          "us_per_op_p95": 0.2861,
+          "ci95_low_us": 0.2585,
+          "ci95_high_us": 0.2762
+        }
+      }
+    },
+    "exact_mssmt": {
+      "D144": {
+        "entries": 64,
+        "max_bytes": 16,
+        "bit_depth": 144,
+        "insert_update": {
+          "ops_per_call": 16,
+          "ops_per_sec_mean": 13087.318,
+          "ops_per_sec_p50": 13093.975,
+          "us_per_op_mean": 76.4226,
+          "us_per_op_std": 1.0467,
+          "us_per_op_p50": 76.3711,
+          "us_per_op_p95": 77.9307,
+          "ci95_low_us": 75.6739,
+          "ci95_high_us": 77.1714
+        },
+        "merge_disjoint_halves": {
+          "ops_per_call": 5,
+          "ops_per_sec_mean": 12114.8077,
+          "ops_per_sec_p50": 12197.0053,
+          "us_per_op_mean": 82.5792,
+          "us_per_op_std": 1.8487,
+          "us_per_op_p50": 81.9874,
+          "us_per_op_p95": 85.435,
+          "ci95_low_us": 81.2566,
+          "ci95_high_us": 83.9017
+        },
+        "extract_proof": {
+          "ops_per_call": 16,
+          "ops_per_sec_mean": 140444.8871,
+          "ops_per_sec_p50": 142698.9049,
+          "us_per_op_mean": 7.1312,
+          "us_per_op_std": 0.3064,
+          "us_per_op_p50": 7.0078,
+          "us_per_op_p95": 7.6659,
+          "ci95_low_us": 6.912,
+          "ci95_high_us": 7.3504,
+          "avg_compressed_wire_bytes": 287.5,
+          "avg_non_empty_siblings": 6.75
+        },
+        "verify_proof": {
+          "ops_per_call": 16,
+          "ops_per_sec_mean": 14890.5732,
+          "ops_per_sec_p50": 14892.0992,
+          "us_per_op_mean": 67.1589,
+          "us_per_op_std": 0.4122,
+          "us_per_op_p50": 67.1497,
+          "us_per_op_p95": 67.7672,
+          "ci95_low_us": 66.864,
+          "ci95_high_us": 67.4538
+        }
+      },
+      "D288": {
+        "entries": 64,
+        "max_bytes": 32,
+        "bit_depth": 288,
+        "insert_update": {
+          "ops_per_call": 16,
+          "ops_per_sec_mean": 6324.6308,
+          "ops_per_sec_p50": 6331.8283,
+          "us_per_op_mean": 158.3234,
+          "us_per_op_std": 6.1237,
+          "us_per_op_p50": 157.9323,
+          "us_per_op_p95": 166.8889,
+          "ci95_low_us": 153.9428,
+          "ci95_high_us": 162.7041
+        },
+        "merge_disjoint_halves": {
+          "ops_per_call": 5,
+          "ops_per_sec_mean": 11005.6126,
+          "ops_per_sec_p50": 11452.5649,
+          "us_per_op_mean": 92.0142,
+          "us_per_op_std": 11.8207,
+          "us_per_op_p50": 87.3501,
+          "us_per_op_p95": 113.2688,
+          "ci95_low_us": 83.558,
+          "ci95_high_us": 100.4703
+        },
+        "extract_proof": {
+          "ops_per_call": 16,
+          "ops_per_sec_mean": 75937.0375,
+          "ops_per_sec_p50": 75799.1976,
+          "us_per_op_mean": 13.1701,
+          "us_per_op_std": 0.135,
+          "us_per_op_p50": 13.1928,
+          "us_per_op_p95": 13.3518,
+          "ci95_low_us": 13.0735,
+          "ci95_high_us": 13.2667,
+          "avg_compressed_wire_bytes": 287.5,
+          "avg_non_empty_siblings": 6.75
+        },
+        "verify_proof": {
+          "ops_per_call": 16,
+          "ops_per_sec_mean": 7060.9422,
+          "ops_per_sec_p50": 7063.8915,
+          "us_per_op_mean": 141.6521,
+          "us_per_op_std": 2.0911,
+          "us_per_op_p50": 141.5664,
+          "us_per_op_p95": 144.324,
+          "ci95_low_us": 140.1562,
+          "ci95_high_us": 143.148
+        }
+      }
+    }
+  },
+  "pwrite_scatter_gather": {
+    "1MB_16x64KB": {
+      "chunk_count": 16,
+      "chunk_bytes": 65536,
+      "total_nar_bytes": 1048672,
+      "buffered": {
+        "total_bytes": 1048672,
+        "mean_mb_s": 3039.0836,
+        "std_mb_s": 229.6693,
+        "p50_mb_s": 3044.6168,
+        "p95_mb_s": 3298.3393,
+        "ci95_low_mb_s": 2847.0771,
+        "ci95_high_mb_s": 3231.09,
+        "mean_ms": 0.3308,
+        "p50_ms": 0.3285,
+        "p95_ms": 0.3705
+      },
+      "fsync": {
+        "total_bytes": 1048672,
+        "mean_mb_s": 2913.2124,
+        "std_mb_s": 152.9822,
+        "p50_mb_s": 2980.1616,
+        "p95_mb_s": 3040.0185,
+        "ci95_low_mb_s": 2723.2629,
+        "ci95_high_mb_s": 3103.1618,
+        "mean_ms": 0.3441,
+        "p50_ms": 0.3356,
+        "p95_ms": 0.3699
+      }
+    },
+    "16MB_64x256KB": {
+      "chunk_count": 64,
+      "chunk_bytes": 262144,
+      "total_nar_bytes": 16777312,
+      "buffered": {
+        "total_bytes": 16777312,
+        "mean_mb_s": 8296.6181,
+        "std_mb_s": 454.8314,
+        "p50_mb_s": 8385.027,
+        "p95_mb_s": 8762.0468,
+        "ci95_low_mb_s": 7916.3735,
+        "ci95_high_mb_s": 8676.8627,
+        "mean_ms": 1.9337,
+        "p50_ms": 1.9091,
+        "p95_ms": 2.0868
+      },
+      "fsync": {
+        "total_bytes": 16777312,
+        "mean_mb_s": 4660.4849,
+        "std_mb_s": 195.9313,
+        "p50_mb_s": 4666.2229,
+        "p95_mb_s": 4839.957,
+        "ci95_low_mb_s": 4417.208,
+        "ci95_high_mb_s": 4903.7618,
+        "mean_ms": 3.4382,
+        "p50_ms": 3.4289,
+        "p95_ms": 3.6343
+      }
+    },
+    "64MB_64x1MB": {
+      "chunk_count": 64,
+      "chunk_bytes": 1048576,
+      "total_nar_bytes": 67108960,
+      "buffered": {
+        "total_bytes": 67108960,
+        "mean_mb_s": 9921.1589,
+        "std_mb_s": 168.7771,
+        "p50_mb_s": 9902.4456,
+        "p95_mb_s": 10122.8493,
+        "ci95_low_mb_s": 9780.0592,
+        "ci95_high_mb_s": 10062.2586,
+        "mean_ms": 6.4525,
+        "p50_ms": 6.4636,
+        "p95_ms": 6.5682
+      },
+      "fsync": {
+        "total_bytes": 67108960,
+        "mean_mb_s": 4618.2049,
+        "std_mb_s": 1108.2934,
+        "p50_mb_s": 4936.2474,
+        "p95_mb_s": 5355.741,
+        "ci95_low_mb_s": 3242.0993,
+        "ci95_high_mb_s": 5994.3105,
+        "mean_ms": 14.8411,
+        "p50_ms": 12.9653,
+        "p95_ms": 21.7977
+      }
+    }
+  }
+}
